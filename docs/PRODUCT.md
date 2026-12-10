@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Generate a clean, shareable contract deployment and permissions card.
+Turn `key=value` lines (`chainId`, `creator`, `message` in the example) into a hashed JSON record with the text as `0x` hex, and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not inspect contracts or render a card.
 
 ## User flow
 
